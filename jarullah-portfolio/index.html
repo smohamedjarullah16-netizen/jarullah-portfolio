@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S. Mohamed Jarullah — Full Stack Developer &amp; Data Analyst</title>
+  <meta name="description" content="Portfolio of S. Mohamed Jarullah — Full Stack Developer, MERN Stack Developer, and Data Analyst from Chennai, India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="pull-cord-wrapper" id="pullCordWrapper" title="Pull to toggle Light / Dark mode" role="button" tabindex="0" aria-label="Toggle Light and Dark theme">
+    <div class="pull-cord-line" id="pullCordLine"></div>
+    <div class="pull-cord-knob" id="pullCordKnob">
+      <div class="pull-cord-ring"></div>
+      <div class="pull-cord-teardrop"></div>
+    </div>
+    <span class="pull-cord-hint" id="pullCordHint">Pull</span>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#home" class="nav-link active" data-nav="home">Home</a>
+      <a href="#work" class="nav-link" data-nav="fullstack" data-door-target="fullstack">Full Stack</a>
+      <a href="#work" class="nav-link" data-nav="mern" data-door-target="mern">MERN Stack</a>
+      <a href="#work" class="nav-link" data-nav="data" data-door-target="data">Data Analysis</a>
+      <a href="#work" class="nav-link" data-nav="cloud" data-door-target="cloud">Python &amp; Cloud</a>
+      <a href="#story" class="nav-link" data-nav="story">My story</a>
+      <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+    </nav>
+
+    <div class="nav-time-pill" aria-live="polite">
+      <span class="time-label">Local time</span>
+      <span class="time-value" id="localTimeText">--:--</span>
+      <span class="time-dot">•</span>
+      <span class="date-value" id="localDateText">--</span>
+    </div>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#home" class="mobile-link" data-nav="home">Home</a>
+    <a href="#work" class="mobile-link" data-door-target="fullstack">Full Stack</a>
+    <a href="#work" class="mobile-link" data-door-target="mern">MERN Stack</a>
+    <a href="#work" class="mobile-link" data-door-target="data">Data Analysis</a>
+    <a href="#work" class="mobile-link" data-door-target="cloud">Python &amp; Cloud</a>
+    <a href="#story" class="mobile-link" data-nav="story">My story</a>
+    <a href="#contact" class="mobile-link" data-nav="contact">Contact</a>
+  </div>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-container">
+        <div class="hero-left">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span>Full Stack Developer &amp; Data Analyst</span>
+          </div>
+
+          <h1 class="hero-heading">
+            <span class="hero-name">Hi, I'm Jarullah.</span>
+            <span class="hero-sub">I am a</span>
+          </h1>
+
+          <div class="flipbook-stage" id="flipbookStage" title="Click to flip role" role="button" tabindex="0" aria-label="Cycle role card">
+            <div class="flipbook-rings" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="flipbook-stack-shadow" aria-hidden="true"></div>
+            <div class="flipbook-card" id="flipbookCard">
+              <div class="flipbook-holes" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div class="flipbook-content">
+                <span class="flipbook-role" id="flipbookRole">Full Stack Dev</span>
+              </div>
+              <span class="flipbook-counter" id="flipbookCounter">01 / 04</span>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#contact" class="btn-primary">
+              <span>Start a project</span>
+              <span class="btn-arrow-circle">→</span>
+            </a>
+            <a href="#work" class="btn-secondary">See my work</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="portrait-frame">
+            <div class="portrait-glow" aria-hidden="true"></div>
+            <div class="portrait-card" id="portraitCard">
+              <div class="portrait-badge-top">CHENNAI • IN</div>
+              <img src="jarullah-photo.jpg" alt="S. Mohamed Jarullah" class="portrait-photo" />
+              <div class="portrait-caption">
+                <strong>S. Mohamed Jarullah</strong>
+                <span>GDG On Campus • GRT IET</span>
+              </div>
+            </div>
+
+            <button class="visiting-card-pill" id="openVisitingCardBtn" type="button">
+              <span class="vc-dot"></span>
+              <span>My visiting card</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom-strip">
+        <span>AVAILABLE FOR WORK</span>
+        <span>CODE • ANALYSE • INNOVATE</span>
+        <a href="#work" class="scroll-explore">SCROLL TO EXPLORE ↓</a>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="work-header">
+        <h2 class="section-title">Magic happens behind the doors</h2>
+        <p class="section-subtitle" id="workSubtitle">Select a door to inspect the craft, then click to enter.</p>
+      </div>
+
+      <div class="doors-stage" id="doorsStage">
+        <div class="doors-grid" id="doorsGrid"></div>
+
+        <div class="door-detail-panel" id="doorDetailPanel" aria-hidden="true">
+          <div class="door-detail-inner">
+            <button class="back-to-doors-btn" id="backToDoorsBtn" type="button">← All doors</button>
+            <h3 class="door-detail-title" id="doorDetailTitle">Full Stack Development</h3>
+            <p class="door-detail-eyebrow" id="doorDetailEyebrow">ARCHITECTURE TO PRODUCTION</p>
+            <ul class="door-checklist" id="doorChecklist"></ul>
+            <div class="door-detail-actions">
+              <button class="btn-primary door-enter-cta" id="doorEnterCta" type="button">
+                <span>Enter this room</span>
+                <span class="btn-arrow-circle">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-showcase-room" id="projectShowcaseRoom" aria-hidden="true">
+        <div class="room-topbar">
+          <button class="room-back-btn" id="exitRoomBtn" type="button">← Back to doors</button>
+          <div class="room-tabs" id="roomTabs"></div>
+        </div>
+        <div class="room-header">
+          <span class="room-eyebrow" id="roomEyebrow">SELECTED WORK</span>
+          <h3 class="room-title" id="roomTitle">Full Stack Projects</h3>
+        </div>
+        <div class="project-cards-stack" id="projectCardsStack"></div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-ambient-glow" aria-hidden="true"></div>
+      <div class="story-container">
+        <div class="story-left">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span>My story</span>
+          </div>
+          <h2 class="story-heading">Let's go back in time.</h2>
+          <p class="story-intro">
+            Computer Science student at GRT Institute of Engineering and Technology, turning data into insights and building full-stack products from scratch.
+          </p>
+          <div class="story-stack-pills">
+            <span>MongoDB</span>
+            <span>Express.js</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Python</span>
+            <span>Power BI</span>
+            <span>AWS</span>
+            <span>C++</span>
+          </div>
+        </div>
+
+        <div class="story-right">
+          <div class="timeline-list">
+            <article class="timeline-item">
+              <div class="timeline-org">
+                <h4>Google Developer Groups On Campus – GRT IET</h4>
+                <span class="timeline-badge">Current</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">2026 – PRESENT</span>
+                <span class="timeline-role">MERN Stack Development Team '26 Member</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Building scalable full-stack web applications using MongoDB, Express.js, React, and Node.js.</li>
+                <li>Collaborating with fellow developers, learning in public, and contributing to campus tech initiatives.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-org">
+                <h4>Smart India Hackathon (SIH) – Internal Screening</h4>
+                <span class="timeline-badge award">2nd Prize • 57 Teams</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">SEP 2026</span>
+                <span class="timeline-role">Solo Web Developer — GRT Heritage</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Secured 2nd Prize among 57 competing teams by conceptualizing and building GRT Heritage from A to Z.</li>
+                <li>Engineered interactive live tourism maps, Heritage DNA cultural index, and AI-guided historical timelines.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-org">
+                <h4>College Project Expo – GRT IET</h4>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">2026</span>
+                <span class="timeline-role">Co-Creator &amp; Web Developer — StudyHub</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Built StudyHub, a centralized academic web platform for previous year question papers, notes, and presentations.</li>
+                <li>Showcased to the institute COO and guided by HOD Dr. Kamal N.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-org">
+                <h4>Thiranex</h4>
+                <span class="timeline-badge">ID: THX-JUN1326-278</span>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">JUN 2026 – JUL 2026</span>
+                <span class="timeline-role">C++ Programming Intern</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Completed intensive 1-month internship covering C++ core concepts, logical reasoning, and programming fundamentals.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-org">
+                <h4>Infosys Springboard</h4>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">JUN 2026</span>
+                <span class="timeline-role">Basics of Python — Certified</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Completed certified Python programming coursework issued by Infosys Limited (verify.onwingspan.com).</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-org">
+                <h4>GRT Institute of Engineering and Technology</h4>
+              </div>
+              <div class="timeline-meta">
+                <span class="timeline-date">2025 – PRESENT</span>
+                <span class="timeline-role">Computer Science • Chennai, Tamil Nadu</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Pursuing Computer Science with focus on Full Stack Web Development, Data Analysis, Cloud (AWS), and ML basics.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          <span>AVAILABLE FOR NEW WORK</span>
+        </div>
+        <h2 class="contact-heading">
+          Got a project?<br />
+          Let's build it together.
+        </h2>
+        <div class="contact-actions">
+          <a href="mailto:smohamedjarullah16@gmail.com" class="btn-primary contact-btn">
+            <span>smohamedjarullah16@gmail.com</span>
+            <span class="btn-arrow-circle">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/s-mohamed-jarullah-237910414/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            LinkedIn Profile ↗
+          </a>
+          <a href="tel:+919043392118" class="btn-secondary">
+            +91 90433 92118
+          </a>
+        </div>
+        <footer class="site-footer">
+          <span>© 2026 S. Mohamed Jarullah. All rights reserved.</span>
+          <span>Chennai, Tamil Nadu, India</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Back to top">↑</button>
+  <div class="portal-overlay" id="portalOverlay" aria-hidden="true"></div>
+
+  <div class="vc-modal-backdrop" id="vcModalBackdrop" aria-hidden="true">
+    <div class="vc-modal" role="dialog" aria-modal="true" aria-labelledby="vcModalTitle">
+      <button class="vc-close" id="vcCloseBtn" aria-label="Close visiting card">✕</button>
+      <div class="vc-card-3d" id="vcCard3d">
+        <div class="vc-top">
+          <span class="vc-tag">DIGITAL VISITING CARD</span>
+          <span class="vc-monogram">MJ</span>
+        </div>
+        <h3 id="vcModalTitle">S. Mohamed Jarullah</h3>
+        <p class="vc-role">Full Stack Developer • MERN Stack • Data Analyst</p>
+        <div class="vc-tagline">"Turning Data into Insights, Building Ideas into Impact"</div>
+        <div class="vc-info-grid">
+          <div>
+            <small>EMAIL</small>
+            <span>smohamedjarullah16@gmail.com</span>
+          </div>
+          <div>
+            <small>PHONE</small>
+            <span>+91 90433 92118</span>
+          </div>
+          <div>
+            <small>LOCATION</small>
+            <span>Chennai, Tamil Nadu, India</span>
+          </div>
+          <div>
+            <small>INSTITUTION</small>
+            <span>GRT Institute of Engineering &amp; Tech</span>
+          </div>
+        </div>
+        <div class="vc-footer-actions">
+          <button class="btn-primary" id="copyEmailBtn" type="button">
+            <span id="copyEmailText">Copy Email</span>
+            <span class="btn-arrow-circle">⎘</span>
+          </button>
+          <a href="https://www.linkedin.com/in/s-mohamed-jarullah-237910414/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
