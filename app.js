@@ -287,7 +287,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function selectDoor(doorId) {
     const door = doorsData.find((d) => d.id === doorId);
     if (!door) return;
-    selectedDoorId = doorId;
+    selectedDoorId = doorId; document.body.classList.add('door-preview'); document.getElementById('work').scrollIntoView({behavior:'smooth'});
     projectShowcaseRoom.classList.remove('active');
     projectShowcaseRoom.setAttribute('aria-hidden', 'true');
     doorsStage.style.display = 'flex';
@@ -305,7 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
     doorDetailPanel.setAttribute('aria-hidden', 'false');
   }
 
-  function resetDoors() { document.body.classList.remove('room-open');
+  function resetDoors() { document.body.classList.remove('room-open','door-preview');
     selectedDoorId = null;
     doorsStage.style.display = 'flex';
     doorsStage.classList.remove('has-selection', 'door-on-right');
