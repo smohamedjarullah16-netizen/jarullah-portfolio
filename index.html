@@ -3,11 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'" />
   <title>S. Mohamed Jarullah — Full Stack Developer &amp; Data Analyst</title>
   <meta name="description" content="Portfolio of S. Mohamed Jarullah — Full Stack Developer, MERN Stack Developer, and Data Analyst from Chennai, India." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <meta property="og:title" content="S. Mohamed Jarullah — Full Stack Developer & Data Analyst" />
+  <meta property="og:description" content="Award-winning full-stack builds, MERN applications and data products by S. Mohamed Jarullah." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jarullahportfolio.in/" />
+  <meta property="og:image" content="https://jarullahportfolio.in/grt-heritage.jpg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -92,7 +99,8 @@
               <span>Start a project</span>
               <span class="btn-arrow-circle">→</span>
             </a>
-            <a href="#work" class="btn-secondary">See my work</a>
+            <a href="Mohamed-Jarullah-Resume.pdf" class="btn-secondary" download>Download Resume ↓</a>
+            <a href="https://github.com/smohamedjarullah16-netizen" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub ↗</a>
           </div>
         </div>
 
@@ -123,7 +131,13 @@
       </div>
     </section>
 
-    <section class="work-section" id="work">
+    <section class="case-vault" id="caseStudies"><div class="case-head"><p class="eyebrow">FEATURED WORK · CASE STUDIES</p><h2>Proof, not just projects</h2><p>Scroll for the full story, or open a door for one room at a time.</p></div><div class="case-grid">
+<article class="case-card"><img src="grt-heritage.jpg" alt="GRT Heritage" loading="eager"><div><span class="case-badge">🏆 SIH Internal · 2nd Prize / 57 Teams</span><h3>GRT Heritage Explorer</h3><p><b>Problem:</b> Heritage, timings, stays and food scattered.</p><p><b>Solution:</b> One explorer with search, maps/GPS and cuisine.</p><p><b>My role:</b> Solo end-to-end developer.</p></div></article>
+<article class="case-card"><img src="studyhub.jpg" alt="StudyHub" loading="eager"><div><span class="case-badge">🎓 Academic Platform</span><h3>GRT StudyHub / Vault</h3><p><b>Problem:</b> Papers, notes and presentations hard to find.</p><p><b>Solution:</b> Department archive with Professor, Student and Admin dashboards.</p><p><b>My role:</b> Platform and role-based UI.</p></div></article>
+<article class="case-card"><img src="mern-stack.jpg" alt="MERN" loading="eager"><div><span class="case-badge">⚛️ GDG · MERN Team ’26</span><h3>MERN Stack Engineering</h3><p>MongoDB, Express, React, Node and REST APIs. I also teach MERN online.</p></div></article>
+<article class="case-card"><img src="data-analysis.jpg" alt="Data" loading="eager"><div><span class="case-badge">📊 Data &amp; BI</span><h3>Business Insights Dashboards</h3><p>Python, Pandas, SQL and Power BI KPI dashboards.</p></div></article></div>
+<div class="cert-vault"><h3>Verified Certificates</h3><div class="cert-grid"><div class="cert-card"><strong>Basics of Python</strong><span>Infosys Springboard</span><small>7 June 2026</small><em>✓ Verified</em></div><div class="cert-card"><strong>C++ Internship</strong><span>Thiranex</span><small>ID THX-JUN1326-278</small><em>✓ Verified</em></div><div class="cert-card"><strong>SIH Internal</strong><span>GRT Heritage</span><small>2nd Prize / 57 teams</small><em>🏆 Award</em></div><div class="cert-card"><strong>GDG On Campus</strong><span>MERN Team</span><small>GRT IET ’26</small><em>✓ Active</em></div></div></div></section>
+<section class="work-section" id="work">
       <div class="work-header">
         <h2 class="section-title">Magic happens behind the doors</h2>
         <p class="section-subtitle" id="workSubtitle">Select a door to inspect the craft, then click to enter.</p>
@@ -147,8 +161,7 @@
           </div>
         </div>
       </div>
-
-      <div class="project-showcase-room" id="projectShowcaseRoom" aria-hidden="true">
+<div class="project-showcase-room" id="projectShowcaseRoom" aria-hidden="true">
         <div class="room-topbar">
           <button class="room-back-btn" id="exitRoomBtn" type="button">← Back to doors</button>
           <div class="room-tabs" id="roomTabs"></div>
@@ -293,9 +306,7 @@
           <a href="https://www.linkedin.com/in/s-mohamed-jarullah-237910414/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
             LinkedIn Profile ↗
           </a>
-          <a href="tel:+919043392118" class="btn-secondary">
-            +91 90433 92118
-          </a>
+          <a href="Mohamed-Jarullah-Resume.pdf" class="btn-secondary" download>Download Resume ↓</a>
         </div>
         <footer class="site-footer">
           <span>© 2026 S. Mohamed Jarullah. All rights reserved.</span>
@@ -314,7 +325,7 @@
       <div class="vc-card-3d" id="vcCard3d">
         <div class="vc-top">
           <span class="vc-tag">DIGITAL VISITING CARD</span>
-          <span class="vc-monogram">MJ</span>
+          <img class="vc-photo" src="jarullah-photo.jpg" alt="S. Mohamed Jarullah" width="64" height="64" loading="eager" decoding="sync">
         </div>
         <h3 id="vcModalTitle">S. Mohamed Jarullah</h3>
         <p class="vc-role">Full Stack Developer • MERN Stack • Data Analyst</p>
@@ -325,8 +336,8 @@
             <span>smohamedjarullah16@gmail.com</span>
           </div>
           <div>
-            <small>PHONE</small>
-            <span>+91 90433 92118</span>
+            <small>PORTFOLIO</small>
+            <span>jarullahportfolio.in</span>
           </div>
           <div>
             <small>LOCATION</small>
