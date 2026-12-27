@@ -386,18 +386,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const mobileDrawer = document.getElementById('mobileDrawer');
 
-  function handleNavAction(el) {
+  function handleNavAction(el, event) {
+    if (event) event.preventDefault();
     const targetDoor = el.dataset.doorTarget;
-    if (targetDoor) selectDoor(targetDoor);
+    if (targetDoor) { resetDoors(); selectDoor(targetDoor); }
+    else { resetDoors(); const id=(el.getAttribute('href')||'#home').slice(1); const t=document.getElementById(id); if(t) setTimeout(()=>t.scrollIntoView({behavior:'smooth'}),30); }
     navLinks.forEach((l) => l.classList.remove('active'));
     const matching = document.querySelector(`.nav-link[data-nav="${el.dataset.nav || el.dataset.doorTarget}"]`);
     if (matching) matching.classList.add('active');
   }
 
-  navLinks.forEach((link) => link.addEventListener('click', () => handleNavAction(link)));
+  navLinks.forEach((link) => link.addEventListener('click', (e) => handleNavAction(link,e)));
   document.querySelectorAll('.mobile-link').forEach((link) => {
-    link.addEventListener('click', () => {
-      handleNavAction(link);
+    link.addEventListener('click', (e) => {
+      handleNavAction(link,e);
       mobileDrawer.classList.remove('open');
       mobileMenuBtn.setAttribute('aria-expanded', 'false');
     });
